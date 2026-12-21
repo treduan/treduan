@@ -67,4 +67,8 @@ Voit tehdä Visual Studio Codessa commitin, kun kirjoitat kenttään commitin mu
 
 ![Commit](commit.png)
 
+Kun olet tekemässä ensimmäistä commitia kyseisellä tietokoneella, sinun on asetettava käyttämäsi sähköposti ja käyttäjätunnus. Saat siis seuraavan virheilmoituksen:
+
+
+
 Opettelemme myöhemmin lisää Gitin käyttöä. Voit lukea lisää Gitin käytön ohjeita sivulta [Github-ohjeita](https://otredu.github.io/github/)<base target="_blank">.
